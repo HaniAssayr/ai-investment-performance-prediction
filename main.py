@@ -1,0 +1,19 @@
+import pandas as pd
+
+df= pd.read_csv("data/stock_data.csv", header=[0,1], index_col=0)
+
+# remove the extra header row:
+df= df.iloc[1:].copy()
+
+# covert index to dates:
+df.index= pd.to_datetime(df.index)
+df.index.name= 'Date'
+
+# converting values to numeric:
+df= df.apply(pd.to_numeric, errors='coerce')
+
+print(df.shape)
+print(df.head(5))
+print(df.isna().sum().sum())
+print(df.iloc[:,0].min(), 'to', df.iloc[:,0].max())
+
