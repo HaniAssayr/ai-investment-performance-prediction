@@ -22,16 +22,15 @@ volatility contain useful information for predicting future stock returns.
 ## Dataset
 Historical daily market data is collected from Yahoo Finance using the `yfinance` Python library.
 
-The project covers:
-
-Ticker      Asset
-AAPL      Apple Inc. 
-MSFT      Microsoft Corporation 
-GOOGL     Alphabet Inc. 
-AMZN      Amazon.com Inc. 
-NVDA      NVIDIA Corporation 
-SPY       S&P 500 ETF benchmark 
-
+| Ticker | Asset |
+|---|---|
+| AAPL | Apple Inc. |
+| MSFT | Microsoft Corporation |
+| GOOGL | Alphabet Inc. |
+| AMZN | Amazon.com Inc. |
+| NVDA | NVIDIA Corporation |
+| SPY | S&P 500 ETF (benchmark) |
+git 
 The dataset includes daily price information and trading volume. 
 Adjusted prices are used to account for stock splits and dividends.
 
