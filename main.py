@@ -19,4 +19,9 @@ df= df.apply(pd.to_numeric, errors='coerce')
 # print(df.isna().sum().sum())
 # print(df.iloc[:,0].min(), 'to', df.iloc[:,0].max())
 
+# 1. Yesterday's return (lagged return)
+features = daily_returns.shift(1).add_suffix('_lag1')
+
+# 2. Average return over the past 5 days
+features['AAPL_ma5'] = daily_returns['AAPL'].rolling(5).mean()
 
