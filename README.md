@@ -50,3 +50,19 @@ and will consider transaction costs when evaluating investment strategies.
 
 ## Disclaimer
 This project is for educational and research purposes only. It does not constitute financial advice.
+
+## Exploratory Data Analysis (EDA) Summary
+
+The EDA examined historical growth, returns, volatility, correlations, maximum drawdown, risk-adjusted performance, and data quality across five stocks (AAPL, AMZN, GOOGL, MSFT, and NVDA), using SPY as the benchmark.
+
+### Key Findings
+- **Growth:** NVDA demonstrated the strongest historical growth, accompanied by the highest volatility.
+- **Risk:** NVDA recorded the largest maximum drawdown (−66.34%), while SPY had the smallest (−33.72%).
+- **Correlation:** All five stocks showed positive correlations with SPY. MSFT had the highest correlation (0.756).
+- **Risk-adjusted performance:** NVDA achieved the highest Sharpe ratio (0.974), compared with 0.582 for SPY.
+- **Data quality:** No missing values or duplicate dates were detected. Extreme returns were identified and require investigation but were not automatically removed.
+
+### Conclusion
+The analysis highlights a trade-off between growth and risk. NVDA delivered the strongest historical performance but also experienced substantial volatility and drawdowns, while SPY exhibited lower downside risk. These findings establish a foundation for feature engineering, time-series model development, and evaluation of ML-driven investment strategies against the benchmark.
+
+*Note: All findings are historical and do not guarantee future performance.*

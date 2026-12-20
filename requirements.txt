@@ -1,11 +1,10 @@
-## Tools and Technologies
-Python
-Pandas and NumPy
 yfinance
-Matplotlib and Seaborn
-Scikit-learn
-Jupyter Notebook
-Git and GitHub
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+jupyter
 
 
 
